@@ -1,0 +1,15 @@
+{
+    "name": "gustavo/myarch-php",
+    "authors": [
+        {
+            "name": "gustavoalvesdev",
+            "email": "gustavoalvesdasilva@outlook.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Arch\\": "src/App"
+        }
+    },
+    "require": {}
+}
